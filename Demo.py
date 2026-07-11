@@ -1,0 +1,2 @@
+str ="Sunny"
+print(str)
